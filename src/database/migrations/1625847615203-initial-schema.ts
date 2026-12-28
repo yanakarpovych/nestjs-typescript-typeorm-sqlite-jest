@@ -9,7 +9,7 @@ export class InitialSchema1625847615203 implements MigrationInterface {
         "id" integer PRIMARY KEY AUTOINCREMENT NOT NULL,
         "email" varchar NOT NULL,
         "password" varchar NOT NULL,
-        "admin" boolean NOT NULL DEFAULT (1)
+        "admin" boolean NOT NULL DEFAULT (0)
       )
     `);
 
